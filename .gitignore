@@ -1,2 +1,10 @@
 mlflow.db
 mlruns/
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+.env
